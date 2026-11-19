@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="QA portfolio of Alexandra Levytska — manual testing, Playwright automation, API testing, and practical QA documentation."
+    />
+    <title>Alexandra Levytska — QA Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Alexandra Levytska — home">
+        <span class="brand-mark">AL</span>
+        <span>Alexandra Levytska</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#approach">Approach</a>
+        <a class="nav-cta" href="https://github.com/AlexandraLevytska1498" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">QA ENGINEER · MANUAL + AUTOMATION</p>
+          <h1>I find the gaps between <span>“it works”</span> and a reliable release.</h1>
+          <p class="hero-intro">
+            I test web and mobile products the way real users use them — including unexpected
+            actions and edge cases. My work turns risks into clear bug reports, practical test
+            coverage, and maintainable Playwright checks.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work</a>
+            <a class="button button-secondary" href="https://github.com/AlexandraLevytska1498/project-demo" target="_blank" rel="noreferrer">View Playwright project</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal" aria-label="Professional summary">
+          <div class="signal-card">
+            <span class="signal-dot"></span>
+            <span>Available for QA projects</span>
+          </div>
+          <div class="hero-stat">
+            <strong>3+ years</strong>
+            <span>hands-on QA experience</span>
+          </div>
+          <div class="hero-stat">
+            <strong>Web · Mobile · API</strong>
+            <span>functional and risk-focused coverage</span>
+          </div>
+          <div class="hero-stat">
+            <strong>Manual + Playwright</strong>
+            <span>documentation and repeatable automation</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Industry experience">
+        <p>Experience across</p>
+        <div>
+          <span>Banking</span>
+          <span>Airline products</span>
+          <span>Jira plugins</span>
+          <span>E-commerce</span>
+        </div>
+      </section>
+
+      <section id="work" class="section-shell section-block">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Evidence, not just a list of tools.</h2>
+          <p>
+            These samples demonstrate how I design checks, document defects, and turn critical
+            user flows into maintainable automated tests.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured reveal">
+            <div class="project-visual code-visual" aria-hidden="true">
+              <div class="code-top"><span></span><span></span><span></span></div>
+              <pre><code><span class="code-keyword">test</span>(<span class="code-string">'updates cart total'</span>, async () =&gt; {
+  <span class="code-comment">// initial state</span>
+  await expect(quantity).toHaveValue(<span class="code-string">'1'</span>);
+  await expect(total).toHaveText(<span class="code-string">'$150'</span>);
+
+  await quantity.press(<span class="code-string">'ArrowUp'</span>);
+
+  await expect(quantity).toHaveValue(<span class="code-string">'2'</span>);
+  await expect(total).toHaveText(<span class="code-string">'$300'</span>);
+});</code></pre>
+            </div>
+            <div class="project-copy">
+              <div class="project-meta"><span>PLAYWRIGHT</span><span>JAVASCRIPT</span><span>E2E</span></div>
+              <h3>E-commerce automation suite</h3>
+              <p>
+                A portfolio suite covering authentication, catalogue filters, cart calculations,
+                access control, checkout, and a complete simulated purchase flow.
+              </p>
+              <ul class="project-facts">
+                <li>14 focused automated tests</li>
+                <li>Page Object Model structure</li>
+                <li>Critical positive and negative paths</li>
+              </ul>
+              <a class="text-link" href="https://github.com/AlexandraLevytska1498/project-demo" target="_blank" rel="noreferrer">Open repository</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-image-link" href="assets/case-studies/manual-qa-case-study-alexandra-levytska.pdf" target="_blank">
+              <img src="assets/manual-qa-cover.png" alt="Cover of the JPetStore manual QA case study" />
+            </a>
+            <div class="project-copy">
+              <div class="project-meta"><span>MANUAL QA</span><span>E-COMMERCE</span></div>
+              <h3>JPetStore cart & checkout</h3>
+              <p>
+                A public demonstration of my checklist structure, defect reporting, execution
+                evidence, and risk-based review of cart and checkout behavior.
+              </p>
+              <ul class="project-facts compact">
+                <li>46 documented checks</li>
+                <li>9 detailed defects</li>
+                <li>2 critical findings</li>
+              </ul>
+              <a class="text-link" href="assets/case-studies/manual-qa-case-study-alexandra-levytska.pdf" target="_blank">View case study PDF</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-image-link" href="assets/case-studies/jira-plugin-qa-documentation-sample-alexandra-levytska.pdf" target="_blank">
+              <img src="assets/jira-plugin-cover.png" alt="Cover of the Jira plugin QA documentation sample" />
+            </a>
+            <div class="project-copy">
+              <div class="project-meta"><span>TEST DESIGN</span><span>JIRA PLUGIN</span></div>
+              <h3>Jira plugin QA documentation</h3>
+              <p>
+                A sanitized sample showing how I write test cases for validation, permissions,
+                and access modes. Names, values, and interface details were changed for NDA safety.
+              </p>
+              <ul class="project-facts compact">
+                <li>9 structured test cases</li>
+                <li>1 complete bug report</li>
+                <li>3 access modes covered</li>
+              </ul>
+              <a class="text-link" href="assets/case-studies/jira-plugin-qa-documentation-sample-alexandra-levytska.pdf" target="_blank">View documentation PDF</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="expertise" class="section-shell section-block">
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT I BRING</p>
+          <h2>QA work that helps teams make decisions.</h2>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card reveal">
+            <span>01</span>
+            <h3>Manual & exploratory testing</h3>
+            <p>Functional, usability, regression, smoke, cross-browser, web, and mobile testing with attention to real user behavior.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span>02</span>
+            <h3>Test documentation</h3>
+            <p>Test plans, test cases, checklists, bug reports, and concise QA summaries that developers can act on.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span>03</span>
+            <h3>Automation</h3>
+            <p>Readable UI automation with Playwright, JavaScript, and TestComplete, focused on critical and repeatable flows.</p>
+          </article>
+          <article class="expertise-card reveal">
+            <span>04</span>
+            <h3>API & process review</h3>
+            <p>API validation, error handling, coverage analysis, and practical recommendations for stronger QA processes.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="approach" class="approach-section">
+        <div class="section-shell approach-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">MY APPROACH</p>
+            <h2>From product risk to clear evidence.</h2>
+            <p>I combine structured coverage with the curiosity of a first-time user.</p>
+          </div>
+          <ol class="process-list">
+            <li class="reveal"><span>Understand</span><p>Clarify users, critical flows, release scope, and the risks that matter most.</p></li>
+            <li class="reveal"><span>Explore</span><p>Test expected behavior, edge cases, interruptions, validation, and cross-platform differences.</p></li>
+            <li class="reveal"><span>Document</span><p>Provide reproducible defects with evidence, impact, expected behavior, and practical priorities.</p></li>
+            <li class="reveal"><span>Strengthen</span><p>Turn stable critical flows into maintainable regression checks and automation where it adds value.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section-shell tools-section reveal">
+        <p class="eyebrow">TOOLS</p>
+        <div class="tool-list" aria-label="QA tools and technologies">
+          <span>Playwright</span><span>JavaScript</span><span>TestComplete</span><span>Postman</span>
+          <span>ReadyAPI</span><span>JMeter</span><span>Lighthouse</span><span>Jira</span>
+          <span>TestRail</span><span>Azure DevOps</span><span>Git</span><span>AI-assisted QA</span>
+        </div>
+      </section>
+
+      <section class="cta-section section-shell reveal">
+        <p class="eyebrow">LET'S WORK TOGETHER</p>
+        <h2>Need a careful QA partner before your next release?</h2>
+        <p>Explore the repository and case studies, then contact me through my professional profile.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/AlexandraLevytska1498" target="_blank" rel="noreferrer">Visit GitHub</a>
+          <a class="button button-secondary" href="#work">Review case studies</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Alexandra Levytska · QA Engineer</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>

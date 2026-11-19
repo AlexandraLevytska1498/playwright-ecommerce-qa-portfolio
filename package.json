@@ -1,0 +1,17 @@
+{
+  "name": "before-starting-my-qa-automation-portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "E-commerce QA automation portfolio built with Playwright and JavaScript",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0"
+  }
+}
