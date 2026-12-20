@@ -10,7 +10,7 @@ The project includes a responsive QA portfolio website in [`docs/`](docs/).
 It presents the automation project together with two manual QA documentation
 samples and is ready to be published with GitHub Pages.
 
-**Live portfolio:** https://alexandralevytska1498.github.io/project-demo/
+**Live portfolio:** https://alexandralevytska1498.github.io/playwright-ecommerce-qa-portfolio/
 
 ## Automated test coverage
 
